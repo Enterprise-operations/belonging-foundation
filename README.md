@@ -17,7 +17,4 @@ Remember----- CTRL + Z is your friend
 -- **Donor Information** - https://belonging.foundation/donor/<br>
 -- **Donor Stripe Portal** - https://donate.stripe.com/test_bIYaHGdWK5gz1K8aEE?locale=en&__embed_source=buy_btn_1ObE4FKj0Am5FA1UQVIrQT9D ***(will switch to live mode once we have Bank Information and PO Box)***
 -- **Belonging Application and Logic README.md** - [`belonging/README.md`] (https://github.com/Ashton-Gates/belonging-foundation/blob/main/belonging/README.md)
- 
-
- Did it work????
 
