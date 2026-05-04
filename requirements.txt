@@ -7,7 +7,7 @@ social-auth-app-django
 uvicorn[standard]
 reportlab==3.6.13
 python-dotenv==1.0.0
-django_eventstream==4.5.1
+django_eventstream==5.3.3
 stripe
 whitenoise
 django-storages[azure] 
